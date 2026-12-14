@@ -46,7 +46,7 @@ public:
     }
 
     void calcArea() override {
-        double newArea = legth * width;
+        double newArea = length * width;
         if (!std::isfinite(newArea)) {
             throw std::invalid_argument("Calculated retangle area is not finite.");
         }

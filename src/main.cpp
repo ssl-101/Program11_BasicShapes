@@ -21,6 +21,7 @@ int main() {
     Circle c1(0.0, 0.0, 3.0, "Circle One");
     Circle c2(1.5, -2.0, 2.5, "Circle Two");
     Rectangle r1(4.0, 5.0, "Rectangle One");
+    Rectangle r2(3.0, 7.0);
     Square s1(6.0, "Square One");
 
     // Store BasicShape* pointers so we get polymorphism without object slicing
