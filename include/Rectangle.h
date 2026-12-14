@@ -14,7 +14,7 @@ private:
     double length;
     double width;
 
-Public:
+public:
     Rectangle(double l, double w, const std::string& n = "Rectangle")
     : BasicShape(n, 0.0), length(0.0), width(0.0) {
     if (!std::isfinite(l) || l <= 0.0 || !std::isfinite(w) || w <= 0.0) {
