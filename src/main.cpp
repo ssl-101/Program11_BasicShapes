@@ -38,7 +38,7 @@ int main() {
     double oldArea = c1.getArea();
     c1.setXcenter(5.0);
     c1.setYcenter(5.0);
-    std:: << "After moving center, area unchanged?"
+    std::cout << "After moving center, area unchanged?"
           << (closeEnough(c1.getArea(), oldArea) ? "Yes":"No")
           << " ( " << c1.getArea() << ")\n";
 
@@ -67,15 +67,15 @@ int main() {
 
     // Test invalid inputs to make sure bad values are rejected and state stayes the same
     std::cout << "\n--- Invalid Input Tests---\n";
-    double saveRadius = c2.getRadius();
-    double saveArea = c2.getArea();
+    double savedRadius = c2.getRadius();
+    double savedArea = c2.getArea();
     try {
         c2.setRadius(-3.0);
     } catch (const std::invalid_argument& e) {
         std::cout << " Bad radius: " << e.what() << "\n";
         std::cout << "Radius/area still interact? "
-                  << (closeEnouth(c2.getRadius(), saveRadius) &&
-                       closeEnouth(c2.getArea(), saveArea) ? "Yes" : "No") << '\n';
+                  << (closeEnough(c2.getRadius(), savedRadius) &&
+                       closeEnough(c2.getArea(), savedArea) ? "Yes" : "No") << '\n';
         
     }
 

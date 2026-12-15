@@ -34,10 +34,10 @@ public:
 
     double getXCenter() const { return xCenter; }
     double getYCenter() const { return yCenter; }
-    double getRadious() const { return radius; }
+    double getRadius() const { return radius; }
 
     //moving the center does not chage the circles size or area.
-    void setXCenter(double x) {
+    void setXcenter(double x) {
         if (!std::isfinite(x)) {
             throw std::invalid_argument("xCenter must be finite.");
         }

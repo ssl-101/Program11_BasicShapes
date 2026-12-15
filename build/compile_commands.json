@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/sihamlee/Documents/CSC222/Program11_BasicShapes/build",
+  "command": "/usr/bin/clang++ -I/Users/sihamlee/Documents/CSC222/Program11_BasicShapes/include -g -std=gnu++17 -arch arm64 -o CMakeFiles/Program11_BasicShapes.dir/src/main.cpp.o -c /Users/sihamlee/Documents/CSC222/Program11_BasicShapes/src/main.cpp",
+  "file": "/Users/sihamlee/Documents/CSC222/Program11_BasicShapes/src/main.cpp",
+  "output": "/Users/sihamlee/Documents/CSC222/Program11_BasicShapes/build/CMakeFiles/Program11_BasicShapes.dir/src/main.cpp.o"
+}
+]
